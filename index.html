@@ -90,7 +90,7 @@ h1{font-size:clamp(30px,8vw,42px);line-height:1.05;margin:0 0 10px;font-weight:8
 {
 const T={
  en:{title:"You found my luggage!",lead:"Thank you so much for scanning. This bag belongs to:",wa:"Message me on WhatsApp",call:"Call me",or:"Or text / call:",howTitle:"To help me get it back",h1:"Tell me where you found it (airport, terminal, carousel, hotel…).",h2:"If you can, share your location in WhatsApp.",h3:"At an airport? Leaving it at the airline's baggage desk works too.",thanks:"Thank you for being kind. 💙",btn:"Español",aria:"Ver en español",msg:"Hi Berke! I found your luggage 🧳"},
- es:{title:"¡Encontraste mi equipaje!",lead:"Muchas gracias por escanear. Esta maleta pertenece a:",wa:"Escríbeme por WhatsApp",call:"Llámame",or:"O escribe / llama al:",howTitle:"Para ayudarme a recuperarla",h1:"Dime dónde la encontraste (aeropuerto, terminal, cinta, hotel…).",h2:"Si puedes, comparte tu ubicación por WhatsApp.",h3:"¿Estás en un aeropuerto? También puedes dejarla en el mostrador de equipaje de la aerolínea.",thanks:"Gracias por tu amabilidad. 💙",btn:"English",aria:"View in English",msg:"¡Hola Berke! Encontré tu equipaje 🧳"}
+ es:{title:"¡Ha encontrado mi equipaje!",lead:"Muchas gracias por escanear el código. Esta maleta pertenece a:",wa:"Escríbame por WhatsApp",call:"Llámeme",or:"O escriba / llame al:",howTitle:"Para ayudarme a recuperarla",h1:"Indíqueme dónde la encontró (aeropuerto, terminal, cinta, hotel…).",h2:"Si puede, comparta su ubicación por WhatsApp.",h3:"¿Está en un aeropuerto? También puede dejarla en el mostrador de equipaje de la aerolínea.",thanks:"Gracias por su amabilidad. 💙",btn:"English",aria:"View in English",msg:"¡Hola, Berke! Encontré su equipaje 🧳"}
 };
 const btn=document.getElementById('lang'),wa=document.getElementById('wa');
 let cur='en';
@@ -100,7 +100,7 @@ function set(l){
  document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=d[e.dataset.t]});
  btn.textContent=d.btn;btn.setAttribute('aria-label',d.aria);
  wa.href='https://wa.me/13059249991?text='+encodeURIComponent(d.msg);
- document.title=l==='es'?'¿Encontraste mi equipaje?':'Found my luggage?';
+ document.title=l==='es'?'¿Encontró mi equipaje?':'Found my luggage?';
 }
 btn.addEventListener('click',()=>set(cur==='en'?'es':'en'));
 set('en');
